@@ -1,0 +1,11 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/quiz/baumann-35</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/quiz/baumann-16</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/quiz/personal-color</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/result/baumann-35</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/result/baumann-16</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/result/personal-color</loc></url>
+</urlset>

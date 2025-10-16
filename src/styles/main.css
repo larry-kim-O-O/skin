@@ -1,0 +1,5 @@
+
+html, body, #app { height: 100%; }
+body { background: #FAFAFF; }
+.container-480 { max-width: 480px; margin: 0 auto; }
+.rounded-xl { border-radius: 16px; }
